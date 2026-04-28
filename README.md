@@ -51,9 +51,25 @@ python src/pipeline.py
 │   └── pipeline.py     # orquestrador (ponto de entrada)
 ├── data/               # banco SQLite gerado (não versionado)
 ├── logs/               # logs de execução (não versionados)
-├── notebooks/          # análises exploratórias (opcional)
+├── notebooks/
+│   └── eda_olist.ipynb # análise exploratória completa
 └── requirements.txt
 ```
+
+---
+
+## Análise Exploratória (EDA)
+
+Com o banco gerado pelo pipeline, o notebook [`notebooks/eda_olist.ipynb`](notebooks/eda_olist.ipynb) responde 6 perguntas de negócio com visualizações:
+
+| # | Análise | Pergunta respondida |
+|---|---|---|
+| 1 | Visão geral | Qual o volume e perfil geral dos pedidos? |
+| 2 | Faturamento | Como evoluiu a receita mês a mês? |
+| 3 | Logística | Quais estados têm pior desempenho de entrega? |
+| 4 | Categorias | Quais categorias lideram em receita e volume? |
+| 5 | Satisfação | Tempo de entrega impacta a nota do cliente? |
+| 6 | Pareto | Quantos vendedores concentram 80% do faturamento? |
 
 ---
 
